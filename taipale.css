@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Afacad Flux", sans-serif;
+}
+
+button:hover {
+    cursor: pointer;
+}
+main {
+    background: linear-gradient(to left, rgb(93, 135, 132), rgb(143, 201, 196), rgb(93, 135, 132));
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: rgb(255, 255, 255);
+}
+a:visited {
+    color: rgb(255, 255, 255);
+}
+
+header {
+    background: linear-gradient(to left, rgb(73, 106, 103), rgb(123, 188, 182), rgb(123, 188, 182), rgb(73, 106, 103));
+    color: rgb(255, 255, 255);
+    font-size: larger;
+    text-align: center;
+    padding-top: 35px;
+    height: 120px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+}
+
+#navbar {
+    background-color: rgb(59, 84, 82);
+    list-style: none;
+    font-size: 180%;
+    text-align: center;
+    margin-left: -40px;
+    padding-top: 12px;
+    padding-bottom: 8px;
+    margin-top: -1px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 3px 3px 3px black;
+}
+
+.navbutton {
+    background: linear-gradient(to left, rgb(143, 201, 196), rgb(99, 148, 142), rgb(79, 117, 113), rgb(79, 117, 113) ,rgb(99, 148, 142), rgb(143, 201, 196));
+    border-radius: 10px;
+    width: 250px;
+    margin: auto;
+    margin-bottom: 5px;
+    height: 50px;
+    padding-top: 5px;
+    box-shadow: 0px 0px 10px black;
+}
+#adjust {
+    display: flex;
+    flex-direction: column;
+    column-gap: 20px;
+}
+
+#text {
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+    width: 300px;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+}
+
+#timgb {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    border-radius: 10px;
+}
+
+.extension {
+    background: linear-gradient(to left, rgb(93, 135, 132), rgb(143, 201, 196), rgb(93, 135, 132));
+    height: 30px;
+}
+
+footer {
+    background: linear-gradient(to left, rgb(73, 106, 103), rgb(123, 188, 182), rgb(123, 188, 182), rgb(73, 106, 103));
+    color: rgb(255, 255, 255);
+    font-size: larger;
+    text-align: center;
+    padding-top: 25px;
+    height: 125px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+}
+
+#yhtbutton {
+    color: rgb(0, 68, 255);
+}
+
+.titles {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+    width: fit-content;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+}
+.rtitles {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+    width: fit-content;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+}
+.t1titles {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+    width: fit-content;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+}
+#t2titles {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+    width: fit-content;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+}
+    .titleses {
+        display: flex;
+        flex-direction: column;
+        margin: auto;
+        text-align: center;
+        background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+        width: fit-content;
+        max-width: 250px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-bottom: 10px;
+        color: white;
+        border-radius: 10px;
+        text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+        box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+        margin-bottom: 30px;
+}
+
+#titleses2 {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(56, 79, 77), rgb(93, 135, 132), rgb(93, 135, 132), rgb(56, 79, 77));
+    width: fit-content;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+    height: 200px;
+}
+#ig {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+#fb {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+
+.titlesbtn {
+    margin: auto;
+    text-align: center;
+    background: linear-gradient(to left, rgb(90, 131, 127), rgb(106, 184, 178), rgb(106, 184, 178), rgb(90, 131, 127));
+    width: fit-content;
+    max-width: 200px;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+    box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 2px solid white;
+}
+
+@media screen and (min-width : 601px) {
+    #navbar {
+        display: flex;
+        flex-direction: row;
+    }
+    .navbutton {
+        transition: transform .1s;
+    }
+    .navbutton:hover {
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+    #container1 {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+    #container2 {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+    #container3 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        margin: auto;
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+    #container3 #titles {
+        margin-top: 0px;
+        height: 400px;
+    }
+    #container4 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-left: 550px;
+        padding-right: 550px;
+    }
+    #container5 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-left: 550px;
+        padding-right: 550px;
+    }
+    #container6 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-left: 550px;
+        padding-right: 550px;
+    }
+    #container7 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-left: 400px;
+        padding-right: 400px;
+    }
+    .titles {
+        width: auto;
+        max-width: 450px;
+        transition: transform .1s;
+        height: 200px;
+        min-height: min-content;
+        width: 600px;
+        min-width: 300px;
+    }
+    .rtitles {
+        width: auto;
+        padding: 20px;
+        text-align: center;
+        max-width: 350px;
+        transition: transform .1s;
+        height: 200px;
+        min-height: min-content;
+        width: 600px;
+        min-width: 300px;
+    }
+    .t1titles {
+        width: auto;
+        padding: 20px;
+        text-align: center;
+        max-width: 350px;
+        transition: transform .1s;
+        height: 250px;
+        min-height: min-content;
+        width: 600px;
+        min-width: 300px;
+    }
+    #t2titles {
+        width: auto;
+        padding: 20px;
+        text-align: center;
+        max-width: 850px;
+        transition: transform .1s;
+        height: 200px;
+        min-height: min-content;
+        width: 600px;
+        min-width: 300px;
+    }
+    .titleses {
+        width: auto;
+        max-width: 450px;
+        transition: transform .1s;
+    }
+    #titleses2 {
+        width: auto;
+        max-width: 450px;
+        transition: transform .1s;
+    }
+    .titles:hover {
+        transform: scale(1.1);
+    }
+    .titleses:hover {
+        transform: scale(1.1);
+    }
+
+    #timgb {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 0px;
+        margin-left: 130px;
+        margin-right: 130px;
+        margin-bottom: 30px;
+    }
+
+    #img1, #img2 {
+        width: 500px;
+    }
+
+    #img1 {
+        border-radius: 20px 0px 0px 20px;
+    }
+    #img2 {
+        border-radius: 0px 20px 20px 0px;
+    }
+
+    .extension {
+        height: 60px;
+    }
+    
+    #text {
+        margin: 0;
+        transition: width 0.5s;
+    }
+    .titlesbtn {
+        margin: auto;
+        text-align: center;
+        background: linear-gradient(to left, rgb(90, 131, 127), rgb(106, 184, 178), rgb(106, 184, 178), rgb(90, 131, 127));
+        width: fit-content;
+        max-width: 200px;
+        padding: 10px;
+        color: white;
+        border-radius: 10px;
+        text-shadow: 0px 5px 10px rgb(0, 0, 0, 0.7);
+        box-shadow: 0px 0px 20px rgb(0, 0, 0, 0.7);
+        margin-top: 15px;
+        margin-bottom: 15px;
+        border: 2px solid white;
+    }
+    button {
+        transition: transform 0.1s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+    }
+}
